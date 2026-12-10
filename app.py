@@ -137,7 +137,7 @@ if process_video:
             test_response = llm.invoke(
                 "Reply with exactly: Model is working."
             )
-            st.write("Model test:", repr(test_response.content))
+            st.write("Model test:", repr(test_response))
 
             prompt = PromptTemplate(
                 template=
